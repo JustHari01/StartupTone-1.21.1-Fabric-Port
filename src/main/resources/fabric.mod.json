@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "stf",
+  "version": "1.0.0+1.21.1-unofficial.1",
+  "name": "Startup Tone (UNOFFICIAL)",
+  "description": "Play a customizable WAV once when the main menu or onboarding screen appears.",
+  "authors": [
+    "KSmc_brigade"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/StartupTone-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cn.ksmcbrigade.stf.StartupToneFabric"
+    ]
+  },
+  "mixins": [
+    "stf.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
