@@ -8,4 +8,3 @@ To customize it, close Minecraft and replace config/st-sound.wav with a short PC
 
 Install on the client with Fabric Loader 0.16.14 or later and Java 21. Build with Gradle 8.14.3 and JDK 21 using `gradle build`. The remapped JAR is in build/libs.
 
-AI tools assisted with porting, sound design, testing and documentation.
